@@ -1482,4 +1482,8 @@
     <string name="bit_perfect_status_unavailable">Недоступно для этого трека (%1$s)</string>
     <string name="legacy_player">Proigryvatel 1.8</string>
     <string name="legacy_player_subtitle">Klassicheskaya komponovka proigryvatelya BitChord 1.8</string>
+    <string name="equalizer_parametric_import">Импорт файла параметрического эквалайзера</string>
+    <string name="equalizer_parametric_import_subtitle">Текстовый файл Equalizer APO или AutoEq (.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">Импортировано фильтров: %1$d</string>
+    <string name="equalizer_parametric_import_failed">В этом файле нет фильтров, которые умеет читать этот эквалайзер</string>
 </resources>

@@ -1428,4 +1428,8 @@
     <string name="bit_perfect_status_unavailable">このトラックでは利用できません（%1$s）</string>
     <string name="legacy_player">Player 1.8</string>
     <string name="legacy_player_subtitle">Classic BitChord 1.8 player layout</string>
+    <string name="equalizer_parametric_import">パラメトリックEQファイルを読み込む</string>
+    <string name="equalizer_parametric_import_subtitle">Equalizer APO または AutoEq のテキストファイル（.txt、.eq）</string>
+    <string name="equalizer_parametric_import_done">%1$d 個のフィルターを読み込みました</string>
+    <string name="equalizer_parametric_import_failed">このイコライザーが読めるフィルターがこのファイルにありません</string>
 </resources>

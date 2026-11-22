@@ -1427,4 +1427,8 @@
     <string name="bit_perfect_status_unavailable">Tidak tersedia untuk trek ini (%1$s)</string>
     <string name="legacy_player">Pemutar 1.8</string>
     <string name="legacy_player_subtitle">Tata letak pemutar BitChord 1.8 yang klasik</string>
+    <string name="equalizer_parametric_import">Impor berkas EQ parametrik</string>
+    <string name="equalizer_parametric_import_subtitle">Berkas teks Equalizer APO atau AutoEq (.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">%1$d filter diimpor</string>
+    <string name="equalizer_parametric_import_failed">Berkas itu tidak berisi filter yang bisa dibaca ekualiser ini</string>
 </resources>

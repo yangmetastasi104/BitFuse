@@ -1433,4 +1433,8 @@
     <string name="bit_perfect_status_unavailable">ไม่พร้อมใช้งานสำหรับแทร็กนี้ (%1$s)</string>
     <string name="legacy_player">Player 1.8</string>
     <string name="legacy_player_subtitle">Classic BitChord 1.8 player layout</string>
+    <string name="equalizer_parametric_import">นำเข้าไฟล์ EQ แบบพาราเมตริก</string>
+    <string name="equalizer_parametric_import_subtitle">ไฟล์ข้อความ Equalizer APO หรือ AutoEq (.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">นำเข้าตัวกรองแล้ว %1$d ตัว</string>
+    <string name="equalizer_parametric_import_failed">ไฟล์นั้นไม่มีตัวกรองที่อีควอไลเซอร์นี้อ่านได้</string>
 </resources>

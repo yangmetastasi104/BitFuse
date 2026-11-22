@@ -1427,4 +1427,8 @@
     <string name="bit_perfect_status_unavailable">此曲目無法使用（%1$s）</string>
     <string name="legacy_player">Player 1.8</string>
     <string name="legacy_player_subtitle">Classic BitChord 1.8 player layout</string>
+    <string name="equalizer_parametric_import">匯入參數等化器檔案</string>
+    <string name="equalizer_parametric_import_subtitle">Equalizer APO 或 AutoEq 文字檔（.txt、.eq）</string>
+    <string name="equalizer_parametric_import_done">已匯入 %1$d 個濾波器</string>
+    <string name="equalizer_parametric_import_failed">該檔案沒有此等化器能讀取的濾波器</string>
 </resources>

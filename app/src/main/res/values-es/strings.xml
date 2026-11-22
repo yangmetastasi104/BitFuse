@@ -1422,4 +1422,8 @@
     <string name="bit_perfect_status_unavailable">No disponible para esta pista (%1$s)</string>
     <string name="legacy_player">Reproductor 1.8</string>
     <string name="legacy_player_subtitle">El clasico diseno del reproductor BitChord 1.8</string>
+    <string name="equalizer_parametric_import">Importar un archivo de EQ paramétrico</string>
+    <string name="equalizer_parametric_import_subtitle">Archivo de texto de Equalizer APO o AutoEq (.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">Se importaron %1$d filtros</string>
+    <string name="equalizer_parametric_import_failed">Ese archivo no tiene filtros que este ecualizador pueda leer</string>
 </resources>

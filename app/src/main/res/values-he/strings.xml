@@ -1455,4 +1455,8 @@
     <string name="bit_perfect_status_unavailable">לא זמין עבור רצועה זו (%1$s)</string>
     <string name="legacy_player">Player 1.8</string>
     <string name="legacy_player_subtitle">Classic BitChord 1.8 player layout</string>
+    <string name="equalizer_parametric_import">ייבוא קובץ אקולייזר פרמטרי</string>
+    <string name="equalizer_parametric_import_subtitle">קובץ טקסט של Equalizer APO או AutoEq (.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">יובאו %1$d מסננים</string>
+    <string name="equalizer_parametric_import_failed">בקובץ הזה אין מסננים שהאקולייזר הזה יודע לקרוא</string>
 </resources>

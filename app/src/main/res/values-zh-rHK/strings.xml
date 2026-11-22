@@ -1425,4 +1425,8 @@
     <string name="download_addon_not_allowed">%1$s 不允許下載，因此你的歌曲將從其他來源儲存。</string>
     <string name="download_addon_needs_lossless_output">%1$s 僅在連接有線、USB 或 LDAC 等級耳機時提供音樂。在連接此類耳機前，下載會略過它，因此你的歌曲將從其他來源儲存。</string>
     <string name="source_downloads_on">允許下載</string>
+    <string name="equalizer_parametric_import">匯入參數等化器檔案</string>
+    <string name="equalizer_parametric_import_subtitle">Equalizer APO 或 AutoEq 文字檔（.txt、.eq）</string>
+    <string name="equalizer_parametric_import_done">已匯入 %1$d 個濾波器</string>
+    <string name="equalizer_parametric_import_failed">該檔案沒有此等化器能讀取的濾波器</string>
 </resources>

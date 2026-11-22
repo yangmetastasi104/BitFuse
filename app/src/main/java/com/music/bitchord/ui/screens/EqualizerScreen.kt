@@ -72,10 +72,14 @@ import com.music.bitchord.playback.EqualizerPreset
 import com.music.bitchord.playback.FilterKind
 import com.music.bitchord.playback.ParametricBand
 import com.music.bitchord.playback.ParametricLayout
+import com.music.bitchord.playback.ParametricEqImport
 import com.music.bitchord.ui.haptics.Haptic
 import com.music.bitchord.ui.haptics.rememberHaptics
 import android.content.Intent
 import android.media.audiofx.AudioEffect
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import java.util.Locale
 import kotlin.math.abs
 import kotlin.math.ln
@@ -126,6 +130,21 @@ fun EqualizerScreen(
 
     val haptics = rememberHaptics()
     var editingBand by remember { mutableStateOf<Int?>(null) }
+    val importDone = stringResource(R.string.equalizer_parametric_import_done)
+    val importFailed = stringResource(R.string.equalizer_parametric_import_failed)
+    val importEq = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) {
+            runCatching {
+                context.contentResolver.openInputStream(uri)?.bufferedReader()?.use { it.readText() }
+                    ?: error("unreadable")
+            }.mapCatching(ParametricEqImport::parse).onSuccess { imported ->
+                AppSettings.importEqualizerParametric(imported)
+                Toast.makeText(context, importDone.format(imported.size), Toast.LENGTH_SHORT).show()
+            }.onFailure {
+                Toast.makeText(context, importFailed, Toast.LENGTH_LONG).show()
+            }
+        }
+    }
 
     Column(
         modifier = modifier
@@ -242,6 +261,15 @@ fun EqualizerScreen(
                 }
 
                 EqualizerMode.PARAMETRIC -> {
+                    SettingsGroup {
+                        SettingsRow(
+                            icon = SfIcons.FileUpload,
+                            title = stringResource(R.string.equalizer_parametric_import),
+                            subtitle = stringResource(R.string.equalizer_parametric_import_subtitle),
+                            onClick = { importEq.launch(arrayOf("text/plain", "application/octet-stream")) },
+                            enabled = true,
+                        )
+                    }
                     SettingsGroup(
                         header = stringResource(R.string.equalizer_parametric_count),
                         footer = stringResource(R.string.equalizer_parametric_count_footer),

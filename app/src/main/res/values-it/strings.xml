@@ -1434,4 +1434,8 @@
     <string name="bit_perfect_status_unavailable">Non disponibile per questo brano (%1$s)</string>
     <string name="legacy_player">Lettore 1.8</string>
     <string name="legacy_player_subtitle">Il layout classico del lettore BitChord 1.8</string>
+    <string name="equalizer_parametric_import">Importa un file EQ parametrico</string>
+    <string name="equalizer_parametric_import_subtitle">File di testo Equalizer APO o AutoEq (.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">Importati %1$d filtri</string>
+    <string name="equalizer_parametric_import_failed">Quel file non contiene filtri che questo equalizzatore sappia leggere</string>
 </resources>

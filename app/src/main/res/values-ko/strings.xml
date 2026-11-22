@@ -1288,4 +1288,8 @@
     <string name="bit_perfect_status_unavailable">이 트랙에서 사용할 수 없음(%1$s)</string>
     <string name="legacy_player">Player 1.8</string>
     <string name="legacy_player_subtitle">Classic BitChord 1.8 player layout</string>
+    <string name="equalizer_parametric_import">파라메트릭 EQ 파일 가져오기</string>
+    <string name="equalizer_parametric_import_subtitle">Equalizer APO 또는 AutoEq 텍스트 파일(.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">필터 %1$d개를 가져왔습니다</string>
+    <string name="equalizer_parametric_import_failed">이 이퀄라이저가 읽을 수 있는 필터가 그 파일에 없습니다</string>
 </resources>

@@ -1450,4 +1450,8 @@
     <string name="bit_perfect_status_unavailable">इस ट्रैक के लिए उपलब्ध नहीं (%1$s)</string>
     <string name="legacy_player">Player 1.8</string>
     <string name="legacy_player_subtitle">Classic BitChord 1.8 player layout</string>
+    <string name="equalizer_parametric_import">पैरामेट्रिक EQ फ़ाइल आयात करें</string>
+    <string name="equalizer_parametric_import_subtitle">Equalizer APO या AutoEq टेक्स्ट फ़ाइल (.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">%1$d फ़िल्टर आयात किए गए</string>
+    <string name="equalizer_parametric_import_failed">उस फ़ाइल में ऐसे फ़िल्टर नहीं हैं जिन्हें यह इक्वलाइज़र पढ़ सके</string>
 </resources>

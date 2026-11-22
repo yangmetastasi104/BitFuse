@@ -1490,4 +1490,8 @@
     <string name="bit_perfect_status_unavailable">Niedostępne dla tego utworu (%1$s)</string>
     <string name="legacy_player">Odtwarzacz 1.8</string>
     <string name="legacy_player_subtitle">Klasyczny uklad odtwarzacza BitChord 1.8</string>
+    <string name="equalizer_parametric_import">Importuj plik korektora parametrycznego</string>
+    <string name="equalizer_parametric_import_subtitle">Plik tekstowy Equalizer APO lub AutoEq (.txt, .eq)</string>
+    <string name="equalizer_parametric_import_done">Zaimportowano filtry: %1$d</string>
+    <string name="equalizer_parametric_import_failed">Ten plik nie zawiera filtrów, które ten korektor potrafi odczytać</string>
 </resources>

@@ -1440,6 +1440,33 @@ object AppSettings {
         saveEqualizerParametric(bands)
     }
 
+    /** Replaces the bank with imported filters, choosing the closest supported size. */
+    fun importEqualizerParametric(imported: List<ParametricBand>) {
+        if (imported.isEmpty()) return
+        val count = if (imported.size > ParametricLayout.SMALL_BANDS) {
+            ParametricLayout.MAX_BANDS
+        } else {
+            ParametricLayout.SMALL_BANDS
+        }
+        val defaults = ParametricLayout.defaults(count)
+        val bands = List(count) { index ->
+            imported.getOrElse(index) { defaults[index] }.let { band ->
+                ParametricBand(
+                    frequencyHz = band.frequencyHz.coerceIn(ParametricLayout.MIN_HZ, ParametricLayout.MAX_HZ),
+                    q = band.q.coerceIn(ParametricLayout.MIN_Q, ParametricLayout.MAX_Q),
+                    gainDb = band.gainDb.coerceIn(-ParametricLayout.RANGE_DB, ParametricLayout.RANGE_DB),
+                    enabled = band.enabled,
+                    kind = band.kind,
+                )
+            }
+        }
+        equalizerParametricBands.value = count
+        equalizerParametric.value = bands
+        prefs.edit().putInt(KEY_EQ_PARAMETRIC_BANDS, count).apply()
+        saveEqualizerParametric(bands)
+        setEqualizerMode(EqualizerMode.PARAMETRIC)
+    }
+
     private fun saveEqualizerParametric(bands: List<ParametricBand>) {
         prefs.edit().putString(KEY_EQ_PARAMETRIC, encodeParametric(bands)).apply()
     }
@@ -2568,6 +2595,5 @@ private const val KEY_EQ_SYSTEM_WIDE = "equalizer_system_wide"
     val bitPerfectOutput = MutableStateFlow(false)
     private const val KEY_BIT_PERFECT_OUTPUT = "bit_perfect_output"
 }
-
 
 
