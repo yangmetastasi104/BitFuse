@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "version": "1.9.2",
+  "build": 37,
+  "revision": "9e91c947040f",
+  "artifacts": [
+    {
+      "platform": "ios",
+      "name": "BitFuse-1.9.2-build37-ios-unsigned.ipa",
+      "sha256": "77b43348830a6a4c15353fe53072486cb0d276e1359eedacd3484f8bae93153e",
+      "minimumOS": "iOS 18.0",
+      "installation": "sign-and-install"
+    }
+  ]
+}
